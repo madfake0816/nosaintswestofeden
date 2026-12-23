@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Schwarzes Brett</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main id="brett-szene" class="scene board-scene">
+    <div class="board-wrap">
+      <h1 id="board-title" class="sr-only"></h1>
+      <section id="board" class="board" aria-labelledby="board-title">
+        <div class="board-surface" aria-hidden="true"></div><div class="scraps" aria-hidden="true"></div>
+        <div id="notices" class="notices"></div>
+      </section>
+      <p class="sr-only" id="board-hint"></p>
+    </div>
+  </main>
+  <dialog id="reading" class="reading" aria-labelledby="reading-title">
+    <div class="reading-content" id="reading-content"></div>
+  </dialog>
+  <div id="street-transition" aria-hidden="true" hidden></div>
+  <main id="intro-scene" class="scene intro-scene" hidden>
+    <article class="document">
+      <div class="document-paper paper-surface">
+        <div class="document-inner">
+          <h1 id="intro-title" tabindex="-1"></h1>
+          <div id="world-text" class="world-text"></div>
+          <button type="button" class="ink-link" id="return-board"></button>
+        </div>
+      </div>
+    </article>
+  </main>
+  <div class="utility">
+    <button id="sound" class="sound-toggle" type="button" aria-pressed="false"><span class="sound-icon" aria-hidden="true">◖</span> <span id="sound-label"></span></button>
+    <a id="credits" href="asset-lizenzen.html"></a>
+  </div>
+  <noscript>Bitte aktiviere JavaScript, um die Aushänge betrachten zu können.</noscript>
+  <div id="error" role="alert" hidden></div>
+</body>
+</html>

@@ -1,0 +1,196 @@
+{
+  "seite": {
+    "browserTitel": "Schwarzes Brett",
+    "brettTitel": "Schwarzes Brett",
+    "brettHinweis": "Wähle einen Aushang zur näheren Betrachtung.",
+    "tonAn": "Geräusche an",
+    "tonAus": "Geräusche aus",
+    "frage": "Möchtest du den Auftrag annehmen?",
+    "annehmen": "Auftrag annehmen",
+    "ablehnen": "Auftrag ablehnen",
+    "schliessen": "Zurück zum Schwarzen Brett",
+    "quellen": "Materialnachweise",
+    "ladefehler": "Die Aushänge konnten nicht geladen werden. Bitte öffne die Website über den lokalen Server."
+  },
+  "einfuehrung": {
+    "titel": "No Saints West of Eden",
+    "absaetze": [
+      "Es gab eine Zeit, in der die Menschen glaubten, dass ein rechtschaffenes Leben belohnt wird. Man errichtete Kirchen, betete für die Gesundheit seiner Angehörigen und bat Gott um Vergebung für die eigenen Verfehlungen.",
+      "Von dieser Zeit ist nicht mehr viel übrig.",
+      "Die Kirchen sind vielerorts verlassen und die wenigen Geistlichen, die noch an ihrem Glauben festhalten, werden von der Bevölkerung belächelt. Nicht weil es den Menschen an Gründen mangelt, zu beten, sondern weil sich Gold als deutlich zuverlässiger erwiesen hat.",
+      "Der technische Fortschritt hat das Leben der Menschen in vielerlei Hinsicht vereinfacht. Eisenbahnen verbinden die größeren Städte miteinander, Schusswaffen sind für nahezu jedermann erhältlich und dort, wo man Gold vermutet, entstehen innerhalb weniger Monate ganze Ortschaften. Nicht selten werden diese ebenso schnell wieder verlassen, wenn sich die Hoffnung auf Reichtum als unbegründet erweist.",
+      "Abseits der größeren Städte bestehen die meisten Ortschaften aus einigen wenigen Holzhäusern, einem Saloon, einem Gemischtwarenladen und, sofern es die finanziellen Mittel der Gemeinde zulassen, einem Sheriffbüro. Die Straßen sind staubig, die Sommer unerträglich heiß und die Versorgung mit Trinkwasser ist nicht überall gewährleistet. Wer von einer Ortschaft zur nächsten reisen möchte, sollte sich im Vorfeld gut überlegen, welche Vorräte er mit sich führt.",
+      "In den größeren Städten hingegen findet man gepflasterte Straßen, elektrisches Licht, Banken und Hotels, deren Einrichtung mehr gekostet hat, als ein Minenarbeiter in seinem gesamten Leben verdienen wird. Nur wenige Straßen weiter leben mitunter ganze Familien unter Bedingungen, die man selbst seinem Vieh nicht zumuten würde.",
+      "Wer über ausreichend Gold verfügt, kann sich nahezu alles erlauben. Recht und Unrecht sind eine Frage dessen, wer es sich leisten kann, Recht zu haben. Ein Menschenleben ist unter Umständen weniger wert als das Pferd, auf dem dieser Mensch reitet.",
+      "Auch die Magie hat ihren Platz in dieser Welt nicht gänzlich verloren. Es empfiehlt sich jedoch, von ihr nicht in aller Öffentlichkeit Gebrauch zu machen. Die Menschen sind misstrauisch und neigen dazu, Dinge, die sie nicht verstehen, als Bedrohung wahrzunehmen. Dass sie dabei gelegentlich einen Unschuldigen hinrichten, wird billigend in Kauf genommen.",
+      "Es steht jedem frei, sein Glück in dieser Welt zu versuchen. Ob als Händler, Minenarbeiter, Kopfgeldjäger oder auf eine weniger rechtschaffene Art und Weise, bleibt jedem selbst überlassen. Die wenigsten Menschen können es sich allerdings leisten, bei der Wahl ihrer Beschäftigung sonderlich wählerisch zu sein.",
+      "Was Euch dazu bewogen hat, auf diesen Aushang zu reagieren, wisst nur Ihr selbst. Vielleicht benötigt Ihr das Gold, vielleicht seid Ihr auf der Suche nach einer Beschäftigung oder habt schlicht nichts Besseres zu tun.",
+      "700 Goldstücke sind jedenfalls ein guter Grund, sich die Sache zumindest einmal anzuhören."
+    ]
+  },
+  "aushaenge": [
+    {
+      "id": "aushang-links-oben",
+      "sichtbar": true,
+      "titel": "TAGELÖHNER",
+      "absaetze": [
+        "Kräftige Hände für Holzarbeiten gesucht.",
+        "Meldung bei Sonnenaufgang."
+      ],
+      "fuss": "Lohn in bar",
+      "aktion": "keine",
+      "stil": "zeitung",
+      "position": {
+        "x": 12,
+        "y": 14,
+        "breite": 25,
+        "hoehe": 38,
+        "drehung": -8,
+        "ebene": 3,
+        "mobil": {
+          "x": 1,
+          "y": 5,
+          "breite": 43,
+          "hoehe": 25,
+          "drehung": -9
+        }
+      }
+    },
+    {
+      "id": "aushang-rechts-oben",
+      "sichtbar": true,
+      "titel": "VERLOREN",
+      "absaetze": [
+        "Braune Stute.",
+        "Weiße Blesse.",
+        "Meldung beim Stall."
+      ],
+      "fuss": "",
+      "aktion": "keine",
+      "stil": "brief",
+      "position": {
+        "x": 79.4,
+        "y": 8,
+        "breite": 15,
+        "hoehe": 36,
+        "drehung": 7,
+        "ebene": 2,
+        "mobil": {
+          "x": 72,
+          "y": 3,
+          "breite": 26,
+          "hoehe": 28,
+          "drehung": 8
+        }
+      }
+    },
+    {
+      "id": "aushang-links-unten",
+      "sichtbar": true,
+      "titel": "WANTED",
+      "absaetze": [
+        "ELIAS REED",
+        "Wegen Viehdiebstahls"
+      ],
+      "fuss": "25 GOLDSTÜCKE",
+      "aktion": "keine",
+      "stil": "wanted",
+      "position": {
+        "x": 11.5,
+        "y": 49.5,
+        "breite": 25,
+        "hoehe": 43,
+        "drehung": 4.5,
+        "ebene": 4,
+        "mobil": {
+          "x": 1,
+          "y": 71.5,
+          "breite": 45,
+          "hoehe": 27,
+          "drehung": -4.5
+        }
+      }
+    },
+    {
+      "id": "aushang-rechts-unten",
+      "sichtbar": true,
+      "titel": "ACHTUNG",
+      "absaetze": [
+        "Kein Anschreiben mehr."
+      ],
+      "fuss": "Der Wirt",
+      "aktion": "keine",
+      "stil": "quittung",
+      "position": {
+        "x": 78.5,
+        "y": 72,
+        "breite": 16.5,
+        "hoehe": 19,
+        "drehung": -7,
+        "ebene": 3,
+        "mobil": {
+          "x": 50,
+          "y": 85,
+          "breite": 45,
+          "hoehe": 13,
+          "drehung": 8
+        }
+      }
+    },
+    {
+      "id": "aushang-mitte-hinten",
+      "sichtbar": true,
+      "titel": "ZU VERKAUFEN",
+      "absaetze": [
+        "Ein Wagenrad.",
+        "Näheres beim Schmied."
+      ],
+      "fuss": "",
+      "aktion": "keine",
+      "stil": "altpapier",
+      "position": {
+        "x": 36.4,
+        "y": 6,
+        "breite": 16.5,
+        "hoehe": 29,
+        "drehung": 10,
+        "ebene": 2,
+        "mobil": {
+          "x": 45,
+          "y": 6,
+          "breite": 27,
+          "hoehe": 19,
+          "drehung": 13
+        }
+      }
+    },
+    {
+      "id": "einladung",
+      "sichtbar": true,
+      "titel": "GESUCHT!",
+      "absaetze": [
+        "Mutige Männer und Frauen in guter körperlicher Verfassung zwecks Aufklärung mysteriöser Vorkommnisse.",
+        "Empfehlungen und Erfahrung sind nicht relevant.",
+        "Diskretion ist erwünscht."
+      ],
+      "fuss": "BELOHNUNG 700 Goldstücke",
+      "aktion": "einladung",
+      "stil": "steckbrief",
+      "position": {
+        "x": 47.7,
+        "y": 23,
+        "breite": 30.2,
+        "hoehe": 63,
+        "drehung": 3.3,
+        "ebene": 5,
+        "mobil": {
+          "x": 12,
+          "y": 26,
+          "breite": 78,
+          "hoehe": 57,
+          "drehung": 2.4
+        }
+      }
+    }
+  ]
+}

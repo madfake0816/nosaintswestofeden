@@ -291,6 +291,16 @@
       $("return-board").textContent = page.schliessen;
       $("intro-title").textContent = config.einfuehrung.titel;
       config.einfuehrung.absaetze.forEach(text => $("world-text").append(el("p", "", text)));
+      const call = config.einfuehrung.charakteraufruf;
+      if (call?.titel && Array.isArray(call.absaetze)) {
+        const section = el("section", "character-call");
+        const heading = el("h2", "", call.titel);
+        heading.id = "character-call-title";
+        section.setAttribute("aria-labelledby", heading.id);
+        section.append(heading);
+        call.absaetze.forEach(text => section.append(el("p", "", text)));
+        $("world-text").after(section);
+      }
       await prepareFonts();
       renderBoard();
     } catch (err) {

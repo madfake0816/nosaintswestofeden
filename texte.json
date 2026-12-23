@@ -26,7 +26,14 @@
       "Es steht jedem frei, sein Glück in dieser Welt zu versuchen. Ob als Händler, Minenarbeiter, Kopfgeldjäger oder auf eine weniger rechtschaffene Art und Weise, bleibt jedem selbst überlassen. Die wenigsten Menschen können es sich allerdings leisten, bei der Wahl ihrer Beschäftigung sonderlich wählerisch zu sein.",
       "Was Euch dazu bewogen hat, auf diesen Aushang zu reagieren, wisst nur Ihr selbst. Vielleicht benötigt Ihr das Gold, vielleicht seid Ihr auf der Suche nach einer Beschäftigung oder habt schlicht nichts Besseres zu tun.",
       "700 Goldstücke sind jedenfalls ein guter Grund, sich die Sache zumindest einmal anzuhören."
-    ]
+    ],
+    "charakteraufruf": {
+      "titel": "Wer seid Ihr?",
+      "absaetze": [
+        "Nun liegt es an Euch, Euren Charakter und seine Vorgeschichte zu ersinnen. Woher kommt Ihr? Womit habt Ihr bisher Euren Lebensunterhalt verdient? Was habt Ihr zurückgelassen und was erhofft Ihr Euch von der Zukunft?",
+        "Haltet Eure Ideen fest und besprecht sie mit dem Spielleiter."
+      ]
+    }
   },
   "aushaenge": [
     {

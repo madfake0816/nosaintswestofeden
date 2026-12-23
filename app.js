@@ -279,7 +279,7 @@
   }
   async function init() {
     try {
-      const response = await fetch("texte.json", {cache:"no-cache"});
+      const response = await fetch("texte.json?v=7", {cache:"no-cache"});
       if (!response.ok) throw new Error("texte.json: " + response.status);
       config = await response.json();
       const page = config.seite;
